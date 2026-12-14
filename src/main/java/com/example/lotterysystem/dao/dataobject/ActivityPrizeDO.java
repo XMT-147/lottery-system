@@ -1,0 +1,40 @@
+package com.example.lotterysystem.dao.dataobject;
+
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+
+/**
+ * @author: xuming
+ * @description: TODO
+ * @date: 2026/5/7 21:59
+ */
+@Data
+@EqualsAndHashCode(callSuper=true)
+public class ActivityPrizeDO extends BaseDO{
+
+    /**
+     * 关丽娜的活动id
+     */
+    private Long activityId;
+
+    /**
+     * 关联的奖品id
+     */
+    private Long prizeId;
+
+    /**
+     * 奖品数量
+     */
+    private Long prizeAmount;
+
+    /**
+     * 奖品等级
+     */
+    private String prizeTiers;
+
+    /**
+     * 奖品状态
+     */
+    private String status;
+}
+
